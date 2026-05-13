@@ -1,0 +1,8 @@
+dia,leche_litros,maiz_kg,lluvia_mm,observacion
+Lunes,35,60,20,Dia con produccion dentro de lo normal 
+Martes,40,26,2,
+Miercoles,60,80,56,dia parcialmente nublado y con llia ligeras
+Jueves,10,5,352,dia muy lluvioso y producion muy baja 
+Viernes,60,95,0 no se evidencio lluvia
+Sabado,0,0,0,no habia agente disponible para la recolecion
+Domingo,110,150,0,dia con mas producion ya que no habia agete el dia interior 
